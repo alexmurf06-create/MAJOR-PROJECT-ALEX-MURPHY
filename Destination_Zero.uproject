@@ -19,5 +19,8 @@
 			"Name": "LudusAI",
 			"Enabled": true
 		}
+	],
+	"AdditionalPluginDirectories": [
+		"BeziPlugins"
 	]
 }
